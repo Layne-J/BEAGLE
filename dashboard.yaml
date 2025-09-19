@@ -1,0 +1,9 @@
+ignored:
+    127.0.0.1: true
+focused: ""
+expanded: true
+threat_ports:
+    - 22
+    - 23
+    - 445
+    - 3389
